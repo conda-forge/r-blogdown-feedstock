@@ -1,15 +1,15 @@
-{% set version = "1.24" %}
+{% set version = "1.25" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
   name: r-blogdown
-  version: "{{ version|replace("-", "_") }}"
+  version: {{ version|replace("-", "_") }}
 
 source:
   url:
     - {{ cran_mirror }}/src/contrib/blogdown_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/blogdown/blogdown_{{ version }}.tar.gz
-  sha256: 763e58bdbefa1c32ce6a8a8170b0f15d3d08fc647d266a740d0670ceb2fe9878
+  sha256: f26609cccbe8d9d348e79247f06ac4b0a5bb06c9706bfd29afa9c4f767432d6d
 
 build:
   number: 0
